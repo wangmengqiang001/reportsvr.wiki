@@ -1,0 +1,3 @@
+On the Web Tool platform(WTP), there are some out-of-box server adapters, e.g. Apache/Tomcat, Basic/http, .... including that some vendors contribute their server adapters. Application Developers can use them to test the applications easily by creating the server, deploying the application and running the server.
+
+In WTP, there are a group of extension points which are designed to allow the vendor to develop the server adapter by themselves easily, even no code only configuration files. 
